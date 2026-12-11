@@ -9,7 +9,7 @@ class Student {
 
     // Constructor 1: No arguments
     Student() {
-        this(101, "Faisal");
+        this(101, "Faizul");
         System.out.println("Default constructor executed");
     }
 
